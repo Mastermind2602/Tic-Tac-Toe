@@ -120,22 +120,27 @@ nav ul li a:hover {
 .bb-0 { border-bottom: 0; }
 .bl-0 { border-left: 0; }
 
-#reset {
+/* Style for all game over screen buttons */
+.gameover-btn {
     font-family: 'New Tegomin', serif;
     font-size: 1.5rem;
     padding: 0.5rem 1.5rem;
     margin-top: 1rem;
-    background-color: var(--reset-bg); /* USE VAR */
-    color: var(--reset-text); /* USE VAR */
+    margin-left: 0.5rem; /* Add some spacing */
+    margin-right: 0.5rem; /* Add some spacing */
+    background-color: var(--reset-bg);
+    color: var(--reset-text);
     border: none;
     border-radius: 5px;
     cursor: pointer;
     transition: background-color 0.3s, color 0.3s;
+    text-decoration: none; /* For the <a> tag */
+    display: inline-block; /* For the <a> tag */
 }
 
-#reset:hover {
-    background-color: var(--reset-hover-bg); /* USE VAR */
-    color: var(--reset-hover-text); /* USE VAR */
+.gameover-btn:hover {
+    background-color: var(--reset-hover-bg);
+    color: var(--reset-hover-text);
 }
 
 @media screen and (max-width: 950px) {
@@ -200,4 +205,7 @@ nav ul li a:hover {
     padding: 5px 8px;
     transition: background-color 0.3s, color 0.3s;
 }
-/* --- END OF NEW CODE --- */
+
+#mainMenuBtn {
+    display: none;
+}

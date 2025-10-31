@@ -1,0 +1,48 @@
+h1 {
+    font-size: 3rem;
+    color: var(--text-color); /* USE VAR */
+    text-align: center
+}
+/* Style for the leaderboard table */
+.leaderboard-table {
+    width: 100%;
+    max-width: 500px;
+    margin: 2rem auto;
+    border-collapse: collapse;
+    font-size: 1.2rem;
+    background-color: var(--board-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--grid-color);
+    font-family: 'New Tegomin', serif;
+}
+
+.leaderboard-table th {
+    background-color: var(--reset-bg);
+    color: var(--reset-text);
+    font-family: 'New Tegomin', serif;
+    font-size: 1.4rem;
+}
+
+.leaderboard-table td:nth-child(1) {
+    font-weight: bold;
+    width: 15%;
+}
+
+.leaderboard-table td:nth-child(3) {
+    font-weight: bold;
+    color: var(--o-color);
+    width: 20%;
+}
+
+/* Center the 'Back to Menu' button */
+.menu-button {
+    margin-top: 1rem;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "tic-tac-toe",
+  "version": "1.0.0",
+  "description": "Tic-Tac-Toe\r A classic web-based Tic-Tac-Toe game built with HTML, CSS, and JavaScript. This project features multiple game modes, a theme selector, and a smart AI opponent.",
+  "main": "index.js",
+  "type": "module",
+"scripts": {
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ajinkya-Nagarkar/Tic-Tac-Toe.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ajinkya-Nagarkar/Tic-Tac-Toe/issues"
+  },
+  "homepage": "https://github.com/Ajinkya-Nagarkar/Tic-Tac-Toe#readme",
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "jest": "^30.2.0"
+  }
+}
